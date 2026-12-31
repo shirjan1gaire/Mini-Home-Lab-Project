@@ -1,13 +1,13 @@
-<picture><img src="portfolio-images/banner.png" width="100%" alt="Mini Data Center Infrastructure Home Lab · Shirjan Gaire"></picture>
->
-**Project Goal:** While preparing for the CompTIA Network+ exam during winter break, I wanted to put the networking concepts I was learning into practice. Using two laptops and a virtual Ubuntu server, I built a mini data center home lab to gain hands-on experience configuring network services, securing infrastructure, and troubleshooting real world IT scenarios.
+<picture><img src="portfolio-images/banner.jpg" width="100%" alt="Mini Data Center Infrastructure Home Lab · Shirjan Gaire"></picture>
+
+**Project Goal:** While preparing for the CompTIA Network+ exam during winter break, I wanted to put the networking concepts I was learning into practice. Using two laptops and a virtual Ubuntu server, I built a mini data center home lab to gain hands-on experience configuring network services, securing infrastructure, and troubleshooting real-world IT scenarios.
 
 
-<picture><img src="https://github.com/user-attachments/assets/05285d50-755c-42ff-865f-c78eafe84f95" width="780" alt="Windows laptop with btop beside a MacBook running UTM"></picture>
+<picture><img src="portfolio-images/home-lab.png" width="780" alt="Windows laptop with btop beside a MacBook running UTM"></picture>
 
-*My lab setup. The Windows laptop on the left displays server activity in btop. The MacBook on the right hosts the Ubuntu virtual machine in UTM.*
+*Illustration of my lab setup. The Windows laptop on the left displays server activity in btop. The MacBook on the right hosts the Ubuntu virtual machine in UTM.*
 
-<picture><img src="https://github.com/user-attachments/assets/94d924e0-4ae0-4e95-bb30-567ff26863e7" width="76%" alt="Project Overview showing all ten home lab chapters"></picture>
+<picture><img src="portfolio-images/project-overview.png" width="76%" alt="Project Overview showing all ten home lab chapters"></picture>
 
 ## Tools & Technologies
 
@@ -62,7 +62,7 @@
 
 I created LAB-SRV-01 in UTM and chose Ubuntu Server for ARM64 to match my MacBook’s processor.
 
-<picture><img src="https://github.com/user-attachments/assets/df950b2d-2ab6-4361-8a94-92c82ac290d6" width="76%" alt="UTM on a MacBook Air hosts Ubuntu Server with 2 vCPUs, 4 GiB RAM and a 30 GiB virtual disk"></picture>
+<picture><img src="portfolio-images/vm.png" width="76%" alt="UTM on a MacBook Air hosts Ubuntu Server with 2 vCPUs, 4 GiB RAM and a 30 GiB virtual disk"></picture>
 
 ***For privacy, I replaced IP addresses and MAC addresses with examples throughout the portfolio.***
 
@@ -83,15 +83,15 @@ Ubuntu could reach the internet, but Windows couldn’t reach Ubuntu. UTM’s de
 I bridged the VM to my home network, resolved an IP conflict with an unused static address in Netplan, and connected from Windows over SSH.
 
 <details>
-<summary><strong>Before · NAT &nbsp; / &nbsp; After · Bridged</strong><br><picture><img src="https://github.com/user-attachments/assets/3515421c-8d1a-4366-9852-4ce442e7cc2e" width="48%" alt="Ubuntu behind a virtual gateway on a separate subnet"></picture> <picture><img src="https://github.com/user-attachments/assets/adebcd1b-cc61-4d20-b90d-668174c23e10" width="48%" alt="Windows connects to Ubuntu over SSH on the same LAN"></picture><br><em>Click to expand or collapse both images</em></summary>
+<summary><strong>Before · NAT &nbsp; / &nbsp; After · Bridged</strong><br><picture><img src="portfolio-images/network-nat.png" width="48%" alt="Ubuntu behind a virtual gateway on a separate subnet"></picture> <picture><img src="portfolio-images/network-bridged.png" width="48%" alt="Windows connects to Ubuntu over SSH on the same LAN"></picture><br><em>Click to expand or collapse both images</em></summary>
 
 **Before · NAT**
 
-<picture><img src="https://github.com/user-attachments/assets/3515421c-8d1a-4366-9852-4ce442e7cc2e" width="100%" alt="Ubuntu behind a virtual gateway on a separate subnet (expanded)"></picture>
+<picture><img src="portfolio-images/network-nat.png" width="100%" alt="Ubuntu behind a virtual gateway on a separate subnet (expanded)"></picture>
 
 **After · Bridged**
 
-<picture><img src="https://github.com/user-attachments/assets/adebcd1b-cc61-4d20-b90d-668174c23e10" width="100%" alt="Windows connects to Ubuntu over SSH on the same LAN (expanded)"></picture>
+<picture><img src="portfolio-images/network-bridged.png" width="100%" alt="Windows connects to Ubuntu over SSH on the same LAN (expanded)"></picture>
 
 </details>
 
@@ -107,7 +107,7 @@ I generated an Ed25519 key pair on Windows and added the public key to Ubuntu. A
 
 I set UFW to block incoming traffic by default and allowed local connections to SSH (22), HTTP (80), and Samba (445).
 
-<picture><img src="https://github.com/user-attachments/assets/a8daedfa-802a-4927-8e87-ac80226fc787" width="76%" alt="UFW allows SSH from the local network, then Ubuntu verifies the client’s key"></picture>
+<picture><img src="portfolio-images/ssh-access.png" width="76%" alt="UFW allows SSH from the local network, then Ubuntu verifies the client’s key"></picture>
 
 ## 04: Deploying Services
 
@@ -121,7 +121,7 @@ I hosted my HTML and CSS site with Nginx on Ubuntu. After opening it from Window
 
 I restricted the HomeLab Samba share to one user, saved a file from Windows, and read it on Ubuntu.
 
-<picture><img src="https://github.com/user-attachments/assets/40ac32a4-9dfc-4221-8264-781c62b36adc" width="76%" alt="Nginx website redesign preview and Samba file sharing test from Windows to Ubuntu"></picture>
+<picture><img src="portfolio-images/services.jpg" width="76%" alt="Nginx website redesign preview and Samba file sharing test from Windows to Ubuntu"></picture>
 
 ## 05: Monitoring Infrastructure
 
@@ -136,15 +136,15 @@ I used btop to identify CPU and memory usage by process. An SSH tunnel let me vi
 Cron ran my Python health check every five minutes. I plotted the results with ggplot2 in R. All 24 checks found Nginx, SSH, Samba, and Glances active.
 
 <details>
-<summary><strong>Live monitoring · btop &nbsp; / &nbsp; Recorded performance · R</strong><br><picture><img src="https://github.com/user-attachments/assets/3d1ec2e4-4cc2-4008-be0f-bfde945cf0bd" width="48%" alt="Live CPU, memory, network and process activity in btop"></picture> <picture><img src="https://github.com/user-attachments/assets/d3a10a0a-5ef5-4134-a801-6786ef0ccf0b" width="48%" alt="R dashboard showing resource usage and service status across 24 checks"></picture><br><em>Click to expand or collapse both images</em></summary>
+<summary><strong>Live monitoring · btop &nbsp; / &nbsp; Recorded performance · R</strong><br><picture><img src="portfolio-images/btop.png" width="48%" alt="Live CPU, memory, network and process activity in btop"></picture> <picture><img src="portfolio-images/server-performance-dashboard.png" width="48%" alt="R dashboard showing resource usage and service status across 24 checks"></picture><br><em>Click to expand or collapse both images</em></summary>
 
 **Live monitoring · btop**
 
-<picture><img src="https://github.com/user-attachments/assets/3d1ec2e4-4cc2-4008-be0f-bfde945cf0bd" width="100%" alt="Live CPU, memory, network and process activity in btop (expanded)"></picture>
+<picture><img src="portfolio-images/btop.png" width="100%" alt="Live CPU, memory, network and process activity in btop (expanded)"></picture>
 
 **Recorded performance · R**
 
-<picture><img src="https://github.com/user-attachments/assets/d3a10a0a-5ef5-4134-a801-6786ef0ccf0b" width="100%" alt="R dashboard showing resource usage and service status across 24 checks (expanded)"></picture>
+<picture><img src="portfolio-images/server-performance-dashboard.png" width="100%" alt="R dashboard showing resource usage and service status across 24 checks (expanded)"></picture>
 
 </details>
 
@@ -163,9 +163,9 @@ I simulated five-minute readings in Python, modeling a midday cooling failure an
 My R plots showed temperature reaching 33.1°C, above the 30°C critical limit. Humidity peaked at 68.8%, triggering a warning below the 70% critical limit.
 
 <details>
-<summary><picture><img src="https://github.com/user-attachments/assets/30613521-4a23-4016-96b2-be4e65f237ff" width="560" alt="Simulated temperature, humidity, and alert levels over 24 hours"></picture><br><em>Click to expand or collapse</em></summary>
+<summary><picture><img src="portfolio-images/environmental-monitoring-dashboard.png" width="560" alt="Simulated temperature, humidity, and alert levels over 24 hours"></picture><br><em>Click to expand or collapse</em></summary>
 
-<picture><img src="https://github.com/user-attachments/assets/30613521-4a23-4016-96b2-be4e65f237ff" width="100%" alt="Simulated temperature, humidity, and alert levels over 24 hours (expanded)"></picture>
+<picture><img src="portfolio-images/environmental-monitoring-dashboard.png" width="100%" alt="Simulated temperature, humidity, and alert levels over 24 hours (expanded)"></picture>
 
 </details>
 
@@ -183,7 +183,7 @@ I scheduled nightly Bash backups with cron and kept seven days on Ubuntu. I sche
 
 I removed a test page (HTTP 404) and restored it from backup. The file matched the original byte for byte and returned HTTP 200.
 
-<picture><img src="https://github.com/user-attachments/assets/dd73b332-371c-40b6-91d7-4f95dbb58182" width="76%" alt="Ubuntu archives support both Windows backups and local file recovery"></picture>
+<picture><img src="portfolio-images/backup-recovery.png" width="76%" alt="Ubuntu archives support both Windows backups and local file recovery"></picture>
 
 ## 08: Troubleshooting and Incident Response
 
@@ -197,7 +197,7 @@ I stopped Nginx to simulate an outage. SSH still worked, but Nginx was inactive 
 
 I configured systemd to restart Nginx on failure, then forced a crash. The logs showed one restart five seconds later. The homepage returned HTTP 200.
 
-<picture><img src="https://github.com/user-attachments/assets/5da2c2b4-9c1b-4a34-9f77-ab3b45885fd6" width="76%" alt="Nginx crash, automatic restart and HTTP verification"></picture>
+<picture><img src="portfolio-images/nginx-recovery.png" width="76%" alt="Nginx crash, automatic restart and HTTP verification"></picture>
 
 ## 09: Discord Alerts
 
@@ -217,7 +217,9 @@ In a separate test, I stopped Nginx. Discord displayed a red “Nginx unavailabl
 
 Once Nginx restarted, the monitor checked the homepage. It sent the green “Nginx recovered” alert only after receiving HTTP 200.
 
-<picture><img src="https://github.com/user-attachments/assets/2d75356b-889b-42ad-8774-cfc2cbc294e8" width="765" alt="Discord outage and recovery alerts with an illustrated channel sidebar"></picture>>
+<picture><img src="portfolio-images/discord-alerts.jpg" width="765" alt="Discord outage and recovery alerts with an illustrated channel sidebar"></picture>
+
+*The Discord sidebar is illustrative. The original alert messages appear in [INC-003](incidents/INC-003-nginx-recovery.md).*
 
 ## 10: Final System Checks
 
@@ -231,7 +233,7 @@ Nginx, SSH, Samba, Glances, the alert monitor, and cron were running. I found no
 
 I verified that UFW restricted SSH, HTTP, and Samba to my local network. Cron still scheduled five-minute health checks and nightly backups.
 
-<picture><img src="https://github.com/user-attachments/assets/bb6c770d-db89-4670-b9df-de014754a8eb" width="76%" alt="Six active services, zero failed units and three ports open to the local network"></picture>
+<picture><img src="portfolio-images/final-checks.png" width="76%" alt="Six active services, zero failed units and three ports open to the local network"></picture>
 
 ## Script Reference
 

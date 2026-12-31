@@ -21,7 +21,7 @@ In a separate alert test, I watched the messages from my [Python monitor](../scr
 | **Nginx unavailable** | The monitor found the service inactive. |
 | **Nginx recovered** | Nginx was active again and the home page returned **HTTP 200**. |
 
-![Discord server alerts showing Nginx unavailable followed by Nginx recovered and HTTP 200](https://github.com/user-attachments/assets/da9d27ff-6f30-4878-83b4-c6edf4e16e7f)
+![Discord server alerts showing Nginx unavailable followed by Nginx recovered and HTTP 200](../portfolio-images/alert-messages.jpg)
 
 *The two messages show the outage and recovery. The five-second interval came from the Ubuntu log and measures the restart only.*
 

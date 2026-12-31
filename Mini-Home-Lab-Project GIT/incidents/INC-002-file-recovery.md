@@ -10,7 +10,7 @@ I moved `testing.html` out of the website folder to simulate an accidental delet
 
 When I opened the page from Windows, Nginx sent back an error page. That response told me the web server was still running, so I checked the file before touching the service.
 
-![Nginx returning 404 Not Found for the missing page](https://github.com/user-attachments/assets/e8b17ed8-9fc2-49f8-b814-2cf08aa3f5d3)
+![Nginx returning 404 Not Found for the missing page](../portfolio-images/missing-page.jpg)
 
 *Before recovery, Nginx answered the request but could not find the page.*
 
@@ -29,7 +29,7 @@ I kept the original in `/tmp` so I could compare it with the restored copy.
 | Local request with `curl` | Nginx returned **HTTP 200 OK**. |
 | Windows browser | The restored page loaded correctly. |
 
-![Ubuntu terminal showing matching SHA-256 checksums, a successful file comparison and HTTP 200](https://github.com/user-attachments/assets/4bbaaeee-1b50-41a9-b912-165de7bb907d)
+![Ubuntu terminal showing matching SHA-256 checksums, a successful file comparison and HTTP 200](../portfolio-images/verification.jpg)
 
 *The last two results confirm that the file matched and Nginx could serve it.*
 

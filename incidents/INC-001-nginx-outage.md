@@ -35,7 +35,7 @@ sudo journalctl -u nginx -n 10 --no-pager
 
 I ran `sudo systemctl start nginx` and checked that `systemctl is-active nginx` returned `active`.
 
-![Ubuntu journal showing Nginx stop at 20:16:50 and start at 20:21:52](../portfolio-images/nginx-journal.jpg)
+![Ubuntu journal showing Nginx stop at 20:16:50 and start at 20:21:52](https://github.com/user-attachments/assets/23b8c147-fff6-49ac-9f97-d3fe6aa5701d)
 
 *The service log shows the manual stop and the start that followed.*
 
@@ -45,7 +45,7 @@ Back on Windows, I tested port 80 again and refreshed the browser. The connectio
 Test-NetConnection 192.168.1.220 -Port 80
 ```
 
-![PowerShell showing TcpTestSucceeded set to True](../portfolio-images/port-check.jpg)
+![PowerShell showing TcpTestSucceeded set to True](https://github.com/user-attachments/assets/4d1c3e76-c3f4-4dfb-aace-653d6ec50973)
 
 *Example addresses from the network diagram — Windows `192.168.1.20` → Ubuntu `192.168.1.220`.*
 

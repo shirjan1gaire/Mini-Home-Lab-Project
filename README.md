@@ -258,6 +258,6 @@ I verified that UFW restricted SSH, HTTP, and Samba to my local network. Cron st
 
 ---
 
-**<ins>AI Usage & Learning Experience</ins>**
+## AI Usage & Learning Experience
 
 Since this was my first project, I did use AI to help me understand networking concepts, troubleshoot issues, and create visuals and documentation. I personally set up the infrastructure, ran all commands, and tested everything myself. Whenever I got stuck, I would use AI to guide me, which made this a great learning experience.

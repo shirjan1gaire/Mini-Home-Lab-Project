@@ -255,3 +255,9 @@ I verified that UFW restricted SSH, HTTP, and Samba to my local network. Cron st
 | [INC-001 · Nginx outage](incidents/INC-001-nginx-outage.md) | Diagnose why the website was down while SSH still worked, then restore access from Windows. |
 | [INC-002 · File recovery](incidents/INC-002-file-recovery.md) | Restore a missing web page from backup and verify that it matched the original byte for byte. |
 | [INC-003 · Automatic recovery](incidents/INC-003-nginx-recovery.md) | Test whether Nginx restarted after a crash and verify Discord alerts for both failure and recovery. |
+
+---
+
+**<ins>AI Usage & Learning Experience</ins>**
+
+Since this was my first project, I did use AI to help me understand networking concepts, troubleshoot issues, and create visuals and documentation. I personally set up the infrastructure, ran all commands, and tested everything myself. Whenever I got stuck, I would use AI to guide me, which made this a great learning experience.
